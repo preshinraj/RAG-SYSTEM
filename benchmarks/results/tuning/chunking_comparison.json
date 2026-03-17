@@ -1,0 +1,26 @@
+{
+  "FIXED": {
+    "n_chunks": 502,
+    "avg_tokens": 197.0,
+    "total_tokens": 98878,
+    "mid_cut_pct": 100.0
+  },
+  "SLIDING": {
+    "n_chunks": 623,
+    "avg_tokens": 161.7,
+    "total_tokens": 100741,
+    "mid_cut_pct": 100.0
+  },
+  "SENTENCE": {
+    "n_chunks": 500,
+    "avg_tokens": 197.8,
+    "total_tokens": 98878,
+    "mid_cut_pct": 100.0
+  },
+  "OPTIMIZED": {
+    "n_chunks": 500,
+    "avg_tokens": 197.8,
+    "total_tokens": 98878,
+    "mid_cut_pct": 100.0
+  }
+}
